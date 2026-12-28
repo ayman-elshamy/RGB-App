@@ -23,6 +23,7 @@ class ThirdActivity : AppCompatActivity() {
 
         backButton.setOnClickListener {
             val i = Intent(this, MainActivity::class.java)
+            i.flags = Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_NEW_TASK
             startActivity(i)
         }
 
